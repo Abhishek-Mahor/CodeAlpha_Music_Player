@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>yourplay</title>
+</head>
+<body>
+    <header>
+        <p class="logo">yourplay</p>
+        
+    </header>
+
+    <main>
+        <section class="music-list">
+            <ul id="tracks">
+                
+                 <li class="song"> 
+                    <audio src="assest/song/dil ruba.mp3"></audio>
+                    <div class="song-icon">
+                        <img src="./assest/img/7826826.png" alt="">
+                    </div>
+                    <div class="song-info">
+                        <div class="song-name">Oo Jane jana</div>
+                        <div class="song-artist">artist&nbsp;<p>Kamal Khan</p></div>
+                    </div>
+                    
+                 </li>
+
+                 <li class="song"> 
+                    <audio src="assest/song/Mera Mann-320kbps.mp3"></audio>
+                    <div class="song-icon">
+                        <img src="./assest/img/7826826.png" alt="">
+                    </div>
+                    <div class="song-info">
+                        <div class="song-name">Man Mera</div>
+                        <div class="song-artist">artist&nbsp;<p>arjit sing</p></div>
+                    </div>
+                    
+                 </li>
+                 <li class="song"> 
+                    <audio src="assest/song/Pasoori_320(PagaiWorld.com).mp3"></audio>
+                    <div class="song-icon">
+                        <img src="./assest/img/7826826.png" alt="">
+                    </div>
+                    <div class="song-info">
+                        <div class="song-name">Pasoori</div>
+                        <div class="song-artist">artist&nbsp;<p>Ali Sethi & Shae Gill</p></div>
+                    </div>
+                    
+                 </li>
+                 <li class="song"> 
+                    <audio src="assest/song/Tera Ban Jaunga From Kabir Singh-320kbps.mp3"></audio>
+                    <div class="song-icon">
+                        <img src="./assest/img/7826826.png" alt="">
+                    </div>
+                    <div class="song-info">
+                        <div class="song-name">Tera Ban Jaunga</div>
+                        <div class="song-artist">artist&nbsp;<p>Akhil Sachdeva & Tulsi Kumar</p></div>
+                    </div>
+                    
+                 </li>
+            </ul>
+        </section>
+       
+        <section class="music-player">
+
+            <div class="track-info">
+                <span id="track-title">Track <span id="track-name">name</span></span>
+                <br>
+                <span id="artist"> <span id="artist-name">name</span></span>
+            </div>
+            
+            <div class="controls">
+                <button class="btn" id="prev">&#9198</button>
+                <button class="btn" id="play-pause">&#9199</button>
+                <button class="btn" id="next">&#9197</button>
+                
+                 <div class="volume-control">
+
+                    <label id="volume-icon" for="volumeSlider">🔊</label>
+                    <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="0.5">
+                 
+                 
+                </div>
+
+                
+
+                 <span id="currentTime">0:00</span> 
+
+                 <span id="duration">0:00</span>
+
+                
+
+
+            </div>
+            <div class="progress">
+        
+                <input type="range" id="bar" min="0" max="100" value="0" title="Progress bar">
+                
+            </div>
+            
+        </section>
+    </main>
+
+   
+
+ <script src="script.js"></script>
+</body>
+</html>
